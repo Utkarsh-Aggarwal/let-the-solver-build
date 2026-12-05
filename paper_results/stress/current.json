@@ -1,0 +1,5269 @@
+{
+ "default": {
+  "crash": 0.0,
+  "shape": 1.0,
+  "exact": 1.0,
+  "per_piece": 1.0,
+  "n_puzzles": 24,
+  "rows": [
+   {
+    "variation": "default",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 8,
+    "photo": "kodim01",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "default",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   }
+  ]
+ },
+ "bg_white": {
+  "crash": 1.0,
+  "shape": 0.0,
+  "exact": 0.0,
+  "per_piece": 0.0,
+  "n_puzzles": 24,
+  "rows": [
+   {
+    "variation": "bg_white",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 8,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_white",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   }
+  ]
+ },
+ "bg_dark": {
+  "crash": 1.0,
+  "shape": 0.0,
+  "exact": 0.0,
+  "per_piece": 0.0,
+  "n_puzzles": 24,
+  "rows": [
+   {
+    "variation": "bg_dark",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 8,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_dark",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   }
+  ]
+ },
+ "bg_blue": {
+  "crash": 1.0,
+  "shape": 0.0,
+  "exact": 0.0,
+  "per_piece": 0.0,
+  "n_puzzles": 24,
+  "rows": [
+   {
+    "variation": "bg_blue",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 8,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "bg_blue",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   }
+  ]
+ },
+ "jpeg90": {
+  "crash": 1.0,
+  "shape": 0.0,
+  "exact": 0.0,
+  "per_piece": 0.0,
+  "n_puzzles": 24,
+  "rows": [
+   {
+    "variation": "jpeg90",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 8,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg90",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   }
+  ]
+ },
+ "jpeg75": {
+  "crash": 1.0,
+  "shape": 0.0,
+  "exact": 0.0,
+  "per_piece": 0.0,
+  "n_puzzles": 24,
+  "rows": [
+   {
+    "variation": "jpeg75",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 8,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg75",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   }
+  ]
+ },
+ "jpeg50": {
+  "crash": 1.0,
+  "shape": 0.0,
+  "exact": 0.0,
+  "per_piece": 0.0,
+  "n_puzzles": 24,
+  "rows": [
+   {
+    "variation": "jpeg50",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 8,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "jpeg50",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   }
+  ]
+ },
+ "noise3": {
+  "crash": 1.0,
+  "shape": 0.0,
+  "exact": 0.0,
+  "per_piece": 0.0,
+  "n_puzzles": 24,
+  "rows": [
+   {
+    "variation": "noise3",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 8,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise3",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   }
+  ]
+ },
+ "noise8": {
+  "crash": 1.0,
+  "shape": 0.0,
+  "exact": 0.0,
+  "per_piece": 0.0,
+  "n_puzzles": 24,
+  "rows": [
+   {
+    "variation": "noise8",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 8,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "noise8",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   }
+  ]
+ },
+ "blur": {
+  "crash": 0.0,
+  "shape": 1.0,
+  "exact": 0.9583333333333334,
+  "per_piece": 0.9798177083333334,
+  "n_puzzles": 24,
+  "rows": [
+   {
+    "variation": "blur",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 8,
+    "photo": "kodim01",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.515625,
+    "shape": 1.0
+   },
+   {
+    "variation": "blur",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   }
+  ]
+ },
+ "scale0.75": {
+  "crash": 1.0,
+  "shape": 0.0,
+  "exact": 0.0,
+  "per_piece": 0.0,
+  "n_puzzles": 24,
+  "rows": [
+   {
+    "variation": "scale0.75",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 8,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale0.75",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   }
+  ]
+ },
+ "scale1.5": {
+  "crash": 1.0,
+  "shape": 0.0,
+  "exact": 0.0,
+  "per_piece": 0.0,
+  "n_puzzles": 24,
+  "rows": [
+   {
+    "variation": "scale1.5",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 8,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "scale1.5",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   }
+  ]
+ },
+ "piece96": {
+  "crash": 0.9583333333333334,
+  "shape": 0.034505208333333336,
+  "exact": 0.0,
+  "per_piece": 0.0013020833333333333,
+  "n_puzzles": 24,
+  "rows": [
+   {
+    "variation": "piece96",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 8,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece96",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.03125,
+    "shape": 0.828125
+   }
+  ]
+ },
+ "piece160": {
+  "crash": 1.0,
+  "shape": 0.0,
+  "exact": 0.0,
+  "per_piece": 0.0,
+  "n_puzzles": 24,
+  "rows": [
+   {
+    "variation": "piece160",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 8,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "piece160",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   }
+  ]
+ },
+ "gap30": {
+  "crash": 0.0,
+  "shape": 1.0,
+  "exact": 1.0,
+  "per_piece": 1.0,
+  "n_puzzles": 24,
+  "rows": [
+   {
+    "variation": "gap30",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 8,
+    "photo": "kodim01",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "gap30",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   }
+  ]
+ },
+ "tab_offcentre": {
+  "crash": 1.0,
+  "shape": 0.0,
+  "exact": 0.0,
+  "per_piece": 0.0,
+  "n_puzzles": 24,
+  "rows": [
+   {
+    "variation": "tab_offcentre",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 8,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   },
+   {
+    "variation": "tab_offcentre",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "RuntimeError: no piece fits: shape reading is probably wrong"
+   }
+  ]
+ },
+ "tab_big": {
+  "crash": 0.0,
+  "shape": 1.0,
+  "exact": 1.0,
+  "per_piece": 1.0,
+  "n_puzzles": 24,
+  "rows": [
+   {
+    "variation": "tab_big",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 8,
+    "photo": "kodim01",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "tab_big",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   }
+  ]
+ },
+ "labels_above": {
+  "crash": 0.0,
+  "shape": 1.0,
+  "exact": 1.0,
+  "per_piece": 1.0,
+  "n_puzzles": 24,
+  "rows": [
+   {
+    "variation": "labels_above",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 8,
+    "photo": "kodim01",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_above",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   }
+  ]
+ },
+ "labels_none": {
+  "crash": 0.0,
+  "shape": 1.0,
+  "exact": 1.0,
+  "per_piece": 1.0,
+  "n_puzzles": 24,
+  "rows": [
+   {
+    "variation": "labels_none",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 8,
+    "photo": "kodim01",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "labels_none",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   }
+  ]
+ },
+ "ids_shuffled": {
+  "crash": 0.0,
+  "shape": 0.3707682291666667,
+  "exact": 0.0,
+  "per_piece": 0.029947916666666668,
+  "n_puzzles": 24,
+  "rows": [
+   {
+    "variation": "ids_shuffled",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.375
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.125,
+    "shape": 0.40625
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.28125
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.125,
+    "shape": 0.390625
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.25
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.3125
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.0625,
+    "shape": 0.34375
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.265625
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.125,
+    "shape": 0.46875
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.296875
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.296875
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.125,
+    "shape": 0.421875
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 8,
+    "photo": "kodim01",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.015625,
+    "shape": 0.38671875
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.4140625
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.015625,
+    "shape": 0.3984375
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.03125,
+    "shape": 0.41796875
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.015625,
+    "shape": 0.3984375
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.03125,
+    "shape": 0.484375
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.03125,
+    "shape": 0.3984375
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.35546875
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.375
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.015625,
+    "shape": 0.43359375
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.375
+   },
+   {
+    "variation": "ids_shuffled",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 0.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.3515625
+   }
+  ]
+ },
+ "rect_4x6": {
+  "crash": 0.5217391304347826,
+  "shape": 0.4782608695652174,
+  "exact": 0.4782608695652174,
+  "per_piece": 0.4782608695652174,
+  "n_puzzles": 23,
+  "rows": [
+   {
+    "variation": "rect_4x6",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "rect_4x6",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   }
+  ]
+ },
+ "rect_6x4": {
+  "crash": 0.5217391304347826,
+  "shape": 0.4782608695652174,
+  "exact": 0.4782608695652174,
+  "per_piece": 0.4782608695652174,
+  "n_puzzles": 23,
+  "rows": [
+   {
+    "variation": "rect_6x4",
+    "n": 4,
+    "photo": "kodim01",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 4,
+    "photo": "kodim02",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 4,
+    "photo": "kodim03",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 4,
+    "photo": "kodim04",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 4,
+    "photo": "kodim05",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 4,
+    "photo": "tex_brick",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 4,
+    "photo": "tex_grass",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 4,
+    "photo": "tex_gravel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 4,
+    "photo": "doc_text",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 4,
+    "photo": "doc_page",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 4,
+    "photo": "dark_moon",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 4,
+    "photo": "synth_colorwheel",
+    "crash": 1.0,
+    "exact": 0.0,
+    "per_piece": 0.0,
+    "shape": 0.0,
+    "error": "ValueError: current reader only supports square grids"
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 8,
+    "photo": "kodim02",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 8,
+    "photo": "kodim03",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 8,
+    "photo": "kodim04",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 8,
+    "photo": "kodim05",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 8,
+    "photo": "tex_brick",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 8,
+    "photo": "tex_grass",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 8,
+    "photo": "tex_gravel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 8,
+    "photo": "doc_text",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 8,
+    "photo": "doc_page",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 8,
+    "photo": "dark_moon",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   },
+   {
+    "variation": "rect_6x4",
+    "n": 8,
+    "photo": "synth_colorwheel",
+    "crash": 0.0,
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "shape": 1.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "4x4": {
+    "exact": 1.0,
+    "per_piece": 1.0,
+    "adjacency": 1.0,
+    "shape_compat": 1.0,
+    "shape_read_acc": 1.0,
+    "n": 2,
+    "sec_per_puzzle": 0.01626952097285539,
+    "n_failures": 0,
+    "n_fallback": 0,
+    "failures": []
+  }
+}

@@ -1,0 +1,8 @@
+# Optional: learned seam network and VLM experiments (pair-fit probe, ID reading). A GPU is recommended.
+-r requirements.txt
+torch>=2.2
+torchvision>=0.17
+easyocr>=1.7
+transformers>=4.49
+accelerate>=0.30
+qwen-vl-utils

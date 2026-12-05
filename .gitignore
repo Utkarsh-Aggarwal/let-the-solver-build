@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+# downloaded data (fetch_data.py, fetch_kodak.py); split definitions are tracked
+data/*
+!data/splits.json
+!data/holdouts.json
+# outputs of local runs; the paper's numbers live in paper_results/
+results/

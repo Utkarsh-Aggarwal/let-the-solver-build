@@ -1,0 +1,172 @@
+{
+  "4x4": {
+    "shape_only": {
+      "exact": 0.5,
+      "per_piece": 0.9375,
+      "adjacency": 0.8541666666666667,
+      "shape_compat": 1.0,
+      "shape_read_acc": 1.0,
+      "n": 2,
+      "sec": 0.015872229007072747
+    },
+    "colour_only": {
+      "exact": 1.0,
+      "per_piece": 1.0,
+      "adjacency": 1.0,
+      "shape_compat": 1.0,
+      "shape_read_acc": 1.0,
+      "n": 2,
+      "sec": 0.013497375010047108
+    },
+    "beam": {
+      "exact": 1.0,
+      "per_piece": 1.0,
+      "adjacency": 1.0,
+      "shape_compat": 1.0,
+      "shape_read_acc": 1.0,
+      "n": 2,
+      "sec": 0.012787208484951407
+    },
+    "full": {
+      "exact": 1.0,
+      "per_piece": 1.0,
+      "adjacency": 1.0,
+      "shape_compat": 1.0,
+      "shape_read_acc": 1.0,
+      "n": 2,
+      "sec": 0.012590395985171199
+    }
+  },
+  "8x8": {
+    "shape_only": {
+      "exact": 0.0,
+      "per_piece": 0.18546875,
+      "adjacency": 0.12303571428571428,
+      "shape_compat": 0.9985714285714287,
+      "shape_read_acc": 1.0,
+      "n": 100,
+      "sec": 0.09036421415978112
+    },
+    "colour_only": {
+      "exact": 0.9,
+      "per_piece": 0.935,
+      "adjacency": 0.9682142857142857,
+      "shape_compat": 0.9785714285714286,
+      "shape_read_acc": 1.0,
+      "n": 100,
+      "sec": 2.533556136249972
+    },
+    "beam": {
+      "exact": 0.99,
+      "per_piece": 0.9921875,
+      "adjacency": 0.9919642857142857,
+      "shape_compat": 1.0,
+      "shape_read_acc": 1.0,
+      "n": 100,
+      "sec": 0.30102980124996975
+    },
+    "full": {
+      "exact": 0.99,
+      "per_piece": 0.9971875,
+      "adjacency": 0.9969642857142857,
+      "shape_compat": 1.0,
+      "shape_read_acc": 1.0,
+      "n": 100,
+      "sec": 0.6757099091701093
+    }
+  },
+  "12x12": {
+    "shape_only": {
+      "exact": 0.0,
+      "per_piece": 0.07277777777777779,
+      "adjacency": 0.05068181818181818,
+      "shape_compat": 0.9987121212121213,
+      "shape_read_acc": 1.0,
+      "n": 100,
+      "sec": 1.0064061037497596
+    },
+    "beam": {
+      "exact": 0.96,
+      "per_piece": 0.9870138888888887,
+      "adjacency": 0.9867424242424242,
+      "shape_compat": 1.0,
+      "shape_read_acc": 1.0,
+      "n": 100,
+      "sec": 1.2301758491600048
+    },
+    "full": {
+      "exact": 0.96,
+      "per_piece": 0.9868055555555556,
+      "adjacency": 0.9879924242424242,
+      "shape_compat": 1.0,
+      "shape_read_acc": 1.0,
+      "n": 100,
+      "sec": 2.8124862358300016
+    },
+    "colour_only": {
+      "exact": 0.8333333333333334,
+      "per_piece": 0.8979166666666667,
+      "adjacency": 0.9574494949494949,
+      "shape_compat": 0.9724747474747474,
+      "shape_read_acc": 1.0,
+      "n": 30,
+      "sec": 5.362316309699478
+    },
+    "full_30": {
+      "exact": 0.9333333333333333,
+      "per_piece": 0.9666666666666667,
+      "adjacency": 0.973989898989899,
+      "shape_compat": 1.0,
+      "shape_read_acc": 1.0,
+      "n": 30,
+      "sec": 3.418133587499809
+    }
+  },
+  "16x16": {
+    "beam": {
+      "exact": 0.89,
+      "per_piece": 0.9465234375,
+      "adjacency": 0.9513124999999999,
+      "shape_compat": 1.0,
+      "shape_read_acc": 1.0,
+      "n": 100,
+      "sec": 3.7543895579097444
+    },
+    "full": {
+      "exact": 0.93,
+      "per_piece": 0.96671875,
+      "adjacency": 0.9675,
+      "shape_compat": 1.0,
+      "shape_read_acc": 1.0,
+      "n": 100,
+      "sec": 6.87432727959007
+    },
+    "shape_only": {
+      "exact": 0.0,
+      "per_piece": 0.0370703125,
+      "adjacency": 0.02675,
+      "shape_compat": 0.998375,
+      "shape_read_acc": 1.0,
+      "n": 100,
+      "sec": 3.0770919854202656
+    },
+    "colour_only": {
+      "exact": 0.8666666666666667,
+      "per_piece": 0.8946614583333333,
+      "adjacency": 0.9321527777777778,
+      "shape_compat": 0.9591666666666666,
+      "shape_read_acc": 1.0,
+      "n": 30,
+      "sec": 16.297212775000176
+    },
+    "full_30": {
+      "exact": 0.9,
+      "per_piece": 0.9350260416666667,
+      "adjacency": 0.9377083333333334,
+      "shape_compat": 1.0,
+      "shape_read_acc": 1.0,
+      "n": 30,
+      "sec": 6.472901188866429
+    }
+  }
+}

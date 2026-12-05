@@ -1,0 +1,16 @@
+4 shape_only {'exact': 0.56, 'per_piece': 0.932, 'adjacency': 0.874, 'shape_compat': 1.0, 'shape_read_acc': 1.0, 'n': 100, 'sec': 0.048}
+4 colour_only {'exact': 0.97, 'per_piece': 0.971, 'adjacency': 0.988, 'shape_compat': 0.99, 'shape_read_acc': 1.0, 'n': 100, 'sec': 0.15}
+4 beam {'exact': 0.99, 'per_piece': 0.999, 'adjacency': 0.998, 'shape_compat': 1.0, 'shape_read_acc': 1.0, 'n': 100, 'sec': 0.013}
+4 full {'exact': 0.99, 'per_piece': 0.999, 'adjacency': 0.998, 'shape_compat': 1.0, 'shape_read_acc': 1.0, 'n': 100, 'sec': 0.013}
+8 shape_only {'exact': 0.0, 'per_piece': 0.185, 'adjacency': 0.123, 'shape_compat': 0.999, 'shape_read_acc': 1.0, 'n': 100, 'sec': 0.09}
+8 colour_only {'exact': 0.9, 'per_piece': 0.935, 'adjacency': 0.968, 'shape_compat': 0.979, 'shape_read_acc': 1.0, 'n': 100, 'sec': 2.534}
+8 beam {'exact': 0.99, 'per_piece': 0.992, 'adjacency': 0.992, 'shape_compat': 1.0, 'shape_read_acc': 1.0, 'n': 100, 'sec': 0.301}
+8 full {'exact': 0.99, 'per_piece': 0.997, 'adjacency': 0.997, 'shape_compat': 1.0, 'shape_read_acc': 1.0, 'n': 100, 'sec': 0.676}
+12 shape_only {'exact': 0.0, 'per_piece': 0.073, 'adjacency': 0.051, 'shape_compat': 0.999, 'shape_read_acc': 1.0, 'n': 100, 'sec': 1.006}
+12 beam {'exact': 0.96, 'per_piece': 0.987, 'adjacency': 0.987, 'shape_compat': 1.0, 'shape_read_acc': 1.0, 'n': 100, 'sec': 1.23}
+12 full {'exact': 0.96, 'per_piece': 0.987, 'adjacency': 0.988, 'shape_compat': 1.0, 'shape_read_acc': 1.0, 'n': 100, 'sec': 2.812}
+16 beam {'exact': 0.89, 'per_piece': 0.947, 'adjacency': 0.951, 'shape_compat': 1.0, 'shape_read_acc': 1.0, 'n': 100, 'sec': 3.754}
+16 full {'exact': 0.93, 'per_piece': 0.967, 'adjacency': 0.968, 'shape_compat': 1.0, 'shape_read_acc': 1.0, 'n': 100, 'sec': 6.874}
+16 shape_only {'exact': 0.0, 'per_piece': 0.037, 'adjacency': 0.027, 'shape_compat': 0.998, 'shape_read_acc': 1.0, 'n': 100, 'sec': 3.077}
+12 colour_only {'exact': 0.833, 'per_piece': 0.898, 'adjacency': 0.957, 'shape_compat': 0.972, 'shape_read_acc': 1.0, 'n': 30, 'sec': 5.362}
+16 colour_only {'exact': 0.867, 'per_piece': 0.895, 'adjacency': 0.932, 'shape_compat': 0.959, 'shape_read_acc': 1.0, 'n': 30, 'sec': 16.297}
